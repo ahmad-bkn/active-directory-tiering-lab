@@ -113,7 +113,7 @@ Aucun mot de passe n'apparaît dans ce dépôt. Les comptes du lab utilisaient d
 ## Auteur
 
 Ahmadou BAKOUAN, étudiant en Master 2 Ingénierie de la cybersécurité et de l'IA.
-[LinkedIn](https://www.linkedin.com/in/ahmadou-bakouan)
+[LinkedIn](https://www.linkedin.com/in/ahmadou-bakouan/)
 
 Encadrement du cours : M. Kragbe.
 
