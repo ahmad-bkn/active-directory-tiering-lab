@@ -1,0 +1,14 @@
+# Systèmes
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Fichiers temporaires Office
+~$*
+*.tmp
+
+# Ne jamais versionner d'identifiants
+*.pfx
+*.key
+*.secret
+credentials*
